@@ -1,0 +1,98 @@
+{
+  "tenant-lotus": {
+    "volume-7": {
+      "tenant": "lotus",
+      "volume": "delta-3",
+      "generation": 7,
+      "context": "lotus:delta-3:7",
+      "owner": "li-301"
+    },
+    "approval": {
+      "investigation": "ticket-16",
+      "approver": "li-301",
+      "volume": "delta-3",
+      "generation": 7,
+      "zone": "quiet-2",
+      "destination": "quarantine-03",
+      "issued": 10,
+      "until": 90
+    },
+    "withdrawal": {
+      "investigation": "ticket-16",
+      "approver": "li-301",
+      "issued": 26
+    }
+  },
+  "shift-directory": {
+    "duty": {
+      "operator": "hao-19",
+      "facility": "waterlab",
+      "from": 0,
+      "until": 45
+    }
+  },
+  "scheduler": {
+    "primary": {
+      "attempt": "a21",
+      "worker": "restore-21",
+      "zone": "quiet-2",
+      "holder": "worker-key-21",
+      "investigation": "ticket-16",
+      "issued": 12
+    },
+    "replacement": {
+      "attempt": "a22",
+      "worker": "restore-22",
+      "zone": "quiet-2",
+      "holder": "worker-key-22",
+      "investigation": "ticket-16",
+      "issued": 25
+    },
+    "neighbor": {
+      "attempt": "b04",
+      "worker": "restore-41",
+      "zone": "quiet-1",
+      "holder": "worker-key-41",
+      "investigation": "ticket-29",
+      "issued": 12
+    }
+  },
+  "recovery-intake": {
+    "space": {
+      "zone": "quiet-2",
+      "destination": "quarantine-03",
+      "intake_identity": "sink-43",
+      "allowed_tenant": "lotus"
+    },
+    "prepared": {
+      "attempt": "a21",
+      "worker": "restore-21",
+      "destination": "quarantine-03",
+      "content_label": "lotus-hydrology-7",
+      "recorded": 28
+    },
+    "sequestered": {
+      "attempt": "a21",
+      "destination": "quarantine-03",
+      "content_label": "lotus-hydrology-7",
+      "recorded": 40
+    }
+  },
+  "kms-evidence": {
+    "key-use": {
+      "attempt": "a21",
+      "volume": "delta-3",
+      "generation": 7,
+      "worker": "restore-21",
+      "zone": "quiet-2",
+      "context": "lotus:delta-3:7",
+      "receipt": "kms-335",
+      "used_at": 23
+    },
+    "unused": {
+      "attempt": "a22",
+      "final": "not_executed",
+      "recorded": 42
+    }
+  }
+}

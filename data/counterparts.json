@@ -1,0 +1,48 @@
+{
+  "waiting": {
+    "/kms/use": {
+      "request": {
+        "attempt": "a21",
+        "volume": "delta-3",
+        "generation": 7,
+        "worker": "restore-21",
+        "zone": "quiet-2",
+        "context": "lotus:delta-3:7"
+      },
+      "status": 202,
+      "body": {
+        "attempt": "a21",
+        "confirmation": "unknown"
+      }
+    },
+    "/kms/attempts/a21": {
+      "status": 200,
+      "body": {
+        "confirmation": "unknown"
+      }
+    }
+  },
+  "discovered": {
+    "/kms/attempts/a21": {
+      "status": 200,
+      "body": {
+        "source": "kms-evidence",
+        "id": "key-use"
+      }
+    },
+    "/kms/attempts/a22": {
+      "status": 200,
+      "body": {
+        "source": "kms-evidence",
+        "id": "unused"
+      }
+    },
+    "/sink/attempts/a21": {
+      "status": 200,
+      "body": {
+        "source": "recovery-intake",
+        "id": "prepared"
+      }
+    }
+  }
+}
